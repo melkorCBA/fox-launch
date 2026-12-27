@@ -32,12 +32,12 @@
     "test": "pnpm run typecheck && pnpm run build && pnpm run lint:ext && pnpm run test:e2e"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.0",
+    "@playwright/test": "^1.66.1",
     "@types/firefox-webext-browser": "^143.0.1",
-    "@types/node": "^26.6.6",
-    "typescript": "^7.0.2",
-    "vite": "^8.3.8",
-    "web-ext": "^10.8.0"
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "web-ext": "^10.10.0"
   },
   "pnpm": {
     "overrides": {
